@@ -22,15 +22,15 @@
             <td>{{ emp.eemail }}</td>  
             <td>{{ emp.econtact }}</td>  
             <td>  
-                <a href="/edit/{{ emp.id }}">Edit</a> |  
-                <a href="/delete/{{ emp.id }}">Delete</a>  
+                <a href="{% url 'edit' emp.id %}">Edit</a> |  
+                <a href="{% url 'delete' emp.id %}">Delete</a>  
             </td>  
         </tr>  
         {% endfor %}  
     </table>  
     <br>  
     <center>  
-        <a href="add/">Add New Employee</a>  
+        <a href="{% url 'add' %}">Add New Employee</a>  
     </center>  
     </body>  
     </html>  

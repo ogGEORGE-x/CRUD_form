@@ -7,7 +7,7 @@
     </head>  
     <body>  
     <h2>Edit Employee</h2>  
-    <form method="POST" action="/update/{{ employee.id }}">  
+    <form method="POST" action="{% url 'update' employee.id %}">  
         {% csrf_token %}  
         <input type="text" name="eid" value="{{ employee.eid }}"><br>  
         <input type="text" name="ename" value="{{ employee.ename }}"><br>  
